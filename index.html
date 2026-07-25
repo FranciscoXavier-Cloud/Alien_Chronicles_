@@ -1,0 +1,71 @@
+<!DOCTYPE HTML5>
+<html lang="es">
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alien Chronicles_</title>
+<!-- 1. Cargas p5.js localmente --> 
+  <script src="p5.js"></script>
+  <!-- Tu archivo de estilos -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- CONTENEDOR PRINCIPAL DEL JUEGO -->
+  <div id="game-container">
+        <!-- SECCIÓN 1: EL CANVA DE P5 (Lado Izquierdo en maquetas LUGAR) -->
+        <!-- Aquí es donde p5.js insertará automáticamente el lienzo -->
+        <div id="canvas-holder">
+            <!-- p5.js se montará aquí automáticamente -->
+        </div>
+
+	<!-- SECCIÓN 2: LA INTERFAZ DEL DIARIO (Lado Derecho en maquetas LUGAR) -->
+        <!-- Este contenedor cambiará dinámicamente con JS -->
+        <div id="journal-interface">
+            
+            <!-- Contenido dinámico (Portada, Lugar, Combate) -->
+            <!-- Ejemplo para la PORTADA (MAQUETAindex.png) -->
+            <div id="screen-portada" class="screen-active">
+                <h1 class="glitch-title">Alien Chronicles_</h1>
+                <!-- Imagen central de portada (temporalmente HTML hasta que p5 cargue) -->
+                <div class="portada-img-placeholder">
+                    <img src="portada1_V1.png" alt="Planeta Alienígena">
+                </div>
+                <button id="btn-start" class="retro-btn">start_</button>
+            </div>
+
+	    <!-- Ejemplo para LUGAR/ACCION (MAQUETALUGAR...) (Oculto al inicio) -->
+            <div id="screen-gameplay" class="screen-hidden">
+                <h2>Bitácora de Supervivencia_</h2>
+                
+                <div class="description-block">
+                    <p id="lugar-desc">Descripción: Has llegado a una cueva que parece la entrada a un mundo totalmente diferente</p>
+                </div>
+
+                <div class="status-block">
+                    <p>Inventario:</p>
+                    <span id="inv-arma" class="inv-item">[ 🗡️ Arma ]</span>
+                    <span id="inv-escudo" class="inv-item">[ 🛡️ Escudo ]</span>
+                </div>
+
+		<div class="actions-block">
+                    <button id="btn-viajar" class="retro-btn">[ Viajar ]</button>
+                    
+                    <!-- Botones de combate (solo visibles cuando hay enemigo) -->
+                    <div id="combat-btns" class="combat-btns-hidden">
+                        <button id="btn-atacar" class="retro-btn">[ Atacar con Dados ]</button>
+                        <button id="btn-huir" class="retro-btn">[ Usar Escudo ]</button>
+                    </div>
+                </div> 
+	    </div><!-- Fin #screen-gameplay -->
+	    
+
+
+        </div> <!-- Fin #journal-interface -->
+  </div> <!-- Fin #game-container -->
+
+    <!-- Tu archivo de código del juego -->
+    <script src="sketch.js"></script>
+</body>
+</html>

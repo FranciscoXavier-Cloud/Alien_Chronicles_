@@ -1,0 +1,11 @@
+JavaScript
+// ==========================================
+// 1. ESTADO Y VARIABLES GLOBALES
+// ==========================================
+let estadoActual = 'PORTADA'; // 'PORTADA', 'EXPLORANDO', 'COMBATE', 'GAME_OVER'
+
+// Inventario del Jugador
+let inventario = {
+    arma: false,
+    escudo: false
+};
